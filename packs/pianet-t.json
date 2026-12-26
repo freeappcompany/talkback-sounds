@@ -1,0 +1,58 @@
+{
+  "id": "pianet-t",
+  "instrument": "electric",
+  "title": "Pianet T",
+  "detail": "Soft plucked reeds with a short decay",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Felt Pads",
+      "values": {
+        "drive": 0.08,
+        "bass": 0.71,
+        "treble": 0.26,
+        "voicing": 0,
+        "spring": 0,
+        "tremolo": 0,
+        "chorus": 0,
+        "model": 2
+      }
+    },
+    {
+      "name": "Swing Bridge",
+      "values": {
+        "drive": 0.41,
+        "bass": 0.53,
+        "treble": 0.63,
+        "voicing": 1,
+        "chorus": 1,
+        "chorusRate": 0.31,
+        "chorusMix": 0.23,
+        "spring": 1,
+        "springDecay": 0.12,
+        "springMix": 0.27,
+        "model": 2
+      }
+    },
+    {
+      "name": "Miniature Amp",
+      "values": {
+        "drive": 0.52,
+        "bass": 0.23,
+        "treble": 0.85,
+        "voicing": 2,
+        "phaser": 1,
+        "phaserRate": 0.38,
+        "phaserDepth": 0.61,
+        "tremolo": 1,
+        "tremoloSpeed": 0.58,
+        "tremoloDepth": 0.25,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

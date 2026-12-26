@@ -1,0 +1,60 @@
+{
+  "id": "reed-200",
+  "instrument": "electric",
+  "title": "Reed 200",
+  "detail": "A bright, gritty reed piano",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Lounge 200",
+      "values": {
+        "drive": 0.22,
+        "bass": 0.64,
+        "treble": 0.37,
+        "voicing": 1,
+        "tremolo": 1,
+        "tremoloDepth": 0.28,
+        "tremoloSpeed": 0.41,
+        "spring": 1,
+        "springMix": 0.23,
+        "model": 1
+      }
+    },
+    {
+      "name": "Dirty Transistor",
+      "values": {
+        "drive": 0.82,
+        "bass": 0.54,
+        "treble": 0.69,
+        "voicing": 2,
+        "drivePedal": 1,
+        "driveGain": 0.43,
+        "driveTone": 0.64,
+        "spring": 0,
+        "tremolo": 0,
+        "output": 0.58,
+        "model": 1
+      }
+    },
+    {
+      "name": "Talk of the Town",
+      "values": {
+        "drive": 0.38,
+        "bass": 0.49,
+        "treble": 0.51,
+        "voicing": 0,
+        "phaser": 1,
+        "phaserRate": 0.24,
+        "phaserDepth": 0.52,
+        "echo": 1,
+        "echoTime": 0.19,
+        "echoMix": 0.17,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

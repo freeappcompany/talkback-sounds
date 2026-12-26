@@ -1,0 +1,57 @@
+{
+  "id": "studio-brass",
+  "instrument": "chamber",
+  "title": "Studio Brass",
+  "detail": "Warm horns and a bright ensemble",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Brass Stabs",
+      "values": {
+        "articulation": 1,
+        "shape": 1,
+        "expression": 0.86,
+        "attack": 0.08,
+        "close": 0.85,
+        "main": 0.7,
+        "hall": 0.18,
+        "reverb": 0.13,
+        "model": 1
+      }
+    },
+    {
+      "name": "Distant Horn",
+      "values": {
+        "articulation": 0,
+        "shape": 0,
+        "expression": 0.43,
+        "attack": 0.38,
+        "release": 0.47,
+        "close": 0.28,
+        "main": 0.72,
+        "hall": 0.74,
+        "reverb": 0.29,
+        "model": 1
+      }
+    },
+    {
+      "name": "Gold Leaf",
+      "values": {
+        "articulation": 2,
+        "shape": 1,
+        "expression": 0.72,
+        "attack": 0.52,
+        "release": 0.38,
+        "width": 0.8,
+        "main": 0.84,
+        "hall": 0.45,
+        "reverb": 0.21,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

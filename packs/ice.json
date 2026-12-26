@@ -1,0 +1,57 @@
+{
+  "id": "ice",
+  "instrument": "glass",
+  "title": "Ice",
+  "detail": "Frozen grains and long decays",
+  "variant": 3,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "North Face",
+      "values": {
+        "position": 0.57,
+        "spread": 0.29,
+        "size": 0.71,
+        "density": 0.78,
+        "freeze": 1,
+        "pitch": 0.5,
+        "width": 0.88,
+        "reverb": 0.62,
+        "model": 3
+      }
+    },
+    {
+      "name": "Breaking Ice",
+      "values": {
+        "position": 0.19,
+        "spread": 0.84,
+        "size": 0.12,
+        "density": 0.37,
+        "drift": 0.58,
+        "motion": 0.67,
+        "pitch": 0.37,
+        "delay": 0.48,
+        "reverb": 0.31,
+        "model": 3
+      }
+    },
+    {
+      "name": "February Light",
+      "values": {
+        "position": 0.47,
+        "spread": 0.6,
+        "size": 0.45,
+        "density": 0.64,
+        "drift": 0.39,
+        "motion": 0.21,
+        "pitch": 0.86,
+        "delay": 0.18,
+        "reverb": 0.52,
+        "model": 3
+      }
+    }
+  ],
+  "zones": []
+}

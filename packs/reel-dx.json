@@ -1,0 +1,72 @@
+{
+  "credit": "Versilian Studios, Versilian Community Sample Library. Remapped and levelled by Talkback Studio.",
+  "detail": "A pitched source for Reel, with the full take, a half-speed loop and a reverse setting.",
+  "id": "reel-dx",
+  "instrument": "reel",
+  "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/",
+  "presets": [
+    {
+      "name": "FM Full Reel",
+      "values": {
+        "age": 0.08,
+        "drive": 0.14,
+        "end": 1,
+        "loop": 0,
+        "model": 0,
+        "output": 0.74,
+        "reverse": 0,
+        "speed": 1,
+        "start": 0,
+        "wow": 0.07
+      }
+    },
+    {
+      "name": "FM Slow Spool",
+      "values": {
+        "age": 0.45,
+        "drive": 0.3,
+        "end": 0.32,
+        "loop": 1,
+        "model": 1,
+        "output": 0.71,
+        "reverse": 0,
+        "speed": 0,
+        "start": 0.01,
+        "wow": 0.25
+      }
+    },
+    {
+      "name": "FM Backspin",
+      "values": {
+        "age": 0.63,
+        "drive": 0.31,
+        "end": 0.32,
+        "loop": 1,
+        "model": 2,
+        "output": 0.76,
+        "reverse": 1,
+        "speed": 1,
+        "start": 0.01,
+        "wow": 0.34
+      }
+    }
+  ],
+  "reviewed": true,
+  "source": "https://github.com/sgossner/VCSL",
+  "title": "FM Electric Tape",
+  "variant": 0,
+  "version": 1,
+  "zones": [
+    {
+      "cents": 1,
+      "file": "reel-dx-001.flac",
+      "gain": 7.022,
+      "high": 127,
+      "loud": 127,
+      "low": 0,
+      "root": 60,
+      "soft": 1,
+      "tracking": 0.84
+    }
+  ]
+}

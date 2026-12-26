@@ -1,0 +1,58 @@
+{
+  "id": "studio-offcuts",
+  "instrument": "reel",
+  "title": "Studio Offcuts",
+  "detail": "Saturated tape fragments and short loops",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "A Few Inches",
+      "values": {
+        "model": 2,
+        "take": 0,
+        "start": 0.42,
+        "end": 0.59,
+        "speed": 1,
+        "loop": 1,
+        "reverse": 0,
+        "drive": 0.61,
+        "age": 0.71,
+        "wow": 0.28
+      }
+    },
+    {
+      "name": "Tail First",
+      "values": {
+        "model": 0,
+        "take": 2,
+        "start": 0.16,
+        "end": 0.96,
+        "speed": 0,
+        "loop": 0,
+        "reverse": 1,
+        "drive": 0.19,
+        "age": 0.22,
+        "wow": 0.1
+      }
+    },
+    {
+      "name": "Copy of a Copy",
+      "values": {
+        "model": 1,
+        "take": 1,
+        "start": 0.07,
+        "end": 0.82,
+        "speed": 1,
+        "loop": 1,
+        "reverse": 0,
+        "drive": 0.68,
+        "age": 0.86,
+        "wow": 0.63
+      }
+    }
+  ],
+  "zones": []
+}

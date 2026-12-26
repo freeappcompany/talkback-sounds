@@ -1,0 +1,63 @@
+{
+  "id": "brass-registers",
+  "instrument": "strings",
+  "title": "Brass Registers",
+  "detail": "Horns, trumpet and low strings",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Horn Stack",
+      "values": {
+        "ensemble": 0,
+        "violin": 0,
+        "viola": 0.23,
+        "cello": 0.47,
+        "bass": 0.31,
+        "horn": 0.97,
+        "trumpet": 0.43,
+        "attack": 0.33,
+        "release": 0.31,
+        "chorus": 0.23,
+        "reverb": 0.19
+      }
+    },
+    {
+      "name": "Brass Section",
+      "values": {
+        "ensemble": 1,
+        "violin": 0.12,
+        "viola": 0.09,
+        "cello": 0.11,
+        "bass": 0.15,
+        "horn": 0.71,
+        "trumpet": 0.94,
+        "attack": 0.09,
+        "release": 0.17,
+        "depth": 0.29,
+        "chorus": 0.39,
+        "reverb": 0.18
+      }
+    },
+    {
+      "name": "Bronze Sunset",
+      "values": {
+        "ensemble": 2,
+        "violin": 0.34,
+        "viola": 0.41,
+        "cello": 0.67,
+        "bass": 0.43,
+        "horn": 0.83,
+        "trumpet": 0.3,
+        "attack": 0.57,
+        "release": 0.62,
+        "depth": 0.61,
+        "chorus": 0.57,
+        "reverb": 0.38
+      }
+    }
+  ],
+  "zones": []
+}

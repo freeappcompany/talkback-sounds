@@ -1,0 +1,46 @@
+{
+  "id": "walnut",
+  "instrument": "drums",
+  "title": "Walnut",
+  "detail": "Warm shells and a long room decay",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Walnut Wide",
+      "values": {
+        "room": 0.7,
+        "overhead": 0.82,
+        "tune": -1,
+        "decay": 1.2,
+        "drive": 0.12,
+        "model": 0
+      }
+    },
+    {
+      "name": "Oak Floor",
+      "values": {
+        "room": 0.48,
+        "overhead": 0.63,
+        "tune": -2,
+        "decay": 0.89,
+        "drive": 0.32,
+        "model": 0
+      }
+    },
+    {
+      "name": "Walnut Close",
+      "values": {
+        "room": 0.09,
+        "overhead": 0.57,
+        "tune": 1,
+        "decay": 0.65,
+        "drive": 0.04,
+        "model": 0
+      }
+    }
+  ],
+  "zones": []
+}

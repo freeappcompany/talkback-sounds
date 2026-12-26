@@ -1,0 +1,52 @@
+{
+  "id": "steel-string",
+  "instrument": "acoustic",
+  "title": "Steel String",
+  "detail": "Dreadnought · Pick and fingers",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Back Porch",
+      "values": {
+        "style": 0,
+        "strum": 0.51,
+        "pick": 0.73,
+        "humanize": 0.32,
+        "body": 0.63,
+        "width": 0.47,
+        "room": 0.53,
+        "model": 0
+      }
+    },
+    {
+      "name": "Bright Fingertips",
+      "values": {
+        "style": 1,
+        "strum": 0.36,
+        "pick": 0.86,
+        "humanize": 0.16,
+        "body": 0.38,
+        "width": 0.73,
+        "room": 0.54,
+        "model": 0
+      }
+    },
+    {
+      "name": "Right Hand",
+      "values": {
+        "style": 2,
+        "strum": 0.78,
+        "pick": 0.69,
+        "humanize": 0.15,
+        "body": 0.43,
+        "width": 0.56,
+        "room": 0.37,
+        "model": 0
+      }
+    }
+  ],
+  "zones": []
+}

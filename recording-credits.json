@@ -1,0 +1,55 @@
+{
+  "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html": {
+    "byline": "Roberto · FreePats",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#SalamanderGrandPiano": {
+    "byline": "Alexander Holm · FreePats",
+    "license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/"
+  },
+  "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW": {
+    "byline": "Gonzalo & Roberto · FreePats",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/026-Acoustic%20Guitar%20%28steel%29.sfz": {
+    "byline": "Jeff Learman",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://github.com/sfzinstruments/GregSullivan.E-Pianos": {
+    "byline": "Greg Sullivan · kinwie",
+    "license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/"
+  },
+  "https://github.com/sfzinstruments/jlearman.jRhodes3d": {
+    "byline": "Jeffrey Learman",
+    "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  "https://github.com/sgossner/VCSL": {
+    "byline": "Sam Gossner · Versilian Studios",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://github.com/thepok/epic-choir": {
+    "byline": "VocalSet · thepok",
+    "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "publication": "Choir samples derived from VocalSet (Wilkins, Seetharaman, Wahl, Pardo 2018), CC BY 4.0, https://doi.org/10.5281/zenodo.1442513. Vowels edited, pitch-adjusted and layered by thepok for epic-choir, https://github.com/thepok/epic-choir. Playback mapping and levels by Talkback Studio. Licence at https://creativecommons.org/licenses/by/4.0/"
+  },
+  "https://shop.karoryfer.com/pages/free-black-and-blue-basses": {
+    "byline": "Karoryfer Samples",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://shop.karoryfer.com/pages/free-samples": {
+    "byline": "Karoryfer Samples",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://versilian-studios.com/vcsl-keys/": {
+    "byline": "Versilian Studios",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://versilian-studios.com/virtuosity-drums/": {
+    "byline": "Austin McMahon · Versilian Studios",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://versilian-studios.com/vsco-community/": {
+    "byline": "Versilian Studios · Ivy Audio",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

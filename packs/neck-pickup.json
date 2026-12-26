@@ -1,0 +1,64 @@
+{
+  "id": "neck-pickup",
+  "instrument": "clav",
+  "title": "Neck Pickup",
+  "detail": "Rounded and full",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Soft Switch",
+      "values": {
+        "brilliant": 0,
+        "treble": 0,
+        "medium": 1,
+        "soft": 1,
+        "damper": 0.31,
+        "tone": 0.44,
+        "auto": 0,
+        "wah": 0.01,
+        "drive": 0.26,
+        "tremolo": 0.14,
+        "reverb": 0.09,
+        "model": 0
+      }
+    },
+    {
+      "name": "Foot Control",
+      "values": {
+        "brilliant": 0,
+        "treble": 1,
+        "medium": 1,
+        "soft": 0,
+        "damper": 0.14,
+        "tone": 0.52,
+        "auto": 0,
+        "wah": 0.45,
+        "drive": 0.44,
+        "tremolo": 0.09,
+        "reverb": 0.13,
+        "model": 0
+      }
+    },
+    {
+      "name": "Envelope Key",
+      "values": {
+        "brilliant": 1,
+        "treble": 0,
+        "medium": 1,
+        "soft": 1,
+        "damper": 0.4,
+        "tone": 0.59,
+        "auto": 1,
+        "wah": 0.74,
+        "drive": 0.23,
+        "tremolo": 0.21,
+        "reverb": 0.18,
+        "model": 0
+      }
+    }
+  ],
+  "zones": []
+}

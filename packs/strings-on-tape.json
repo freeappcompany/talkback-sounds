@@ -1,0 +1,61 @@
+{
+  "id": "strings-on-tape",
+  "instrument": "tape",
+  "title": "Strings",
+  "detail": "Bowed strings with gentle pitch drift",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Spare Reels",
+      "values": {
+        "age": 0.36,
+        "wow": 0.23,
+        "flutter": 0.19,
+        "tone": 0.59,
+        "speed": 1,
+        "reverse": 0,
+        "attack": 0.23,
+        "release": 0.38,
+        "delay": 0.11,
+        "reverb": 0.26,
+        "model": 2
+      }
+    },
+    {
+      "name": "Worn Leader",
+      "values": {
+        "age": 0.84,
+        "wow": 0.76,
+        "flutter": 0.51,
+        "tone": 0.35,
+        "speed": 1,
+        "reverse": 0,
+        "attack": 0.11,
+        "release": 0.23,
+        "delay": 0.17,
+        "reverb": 0.15,
+        "model": 2
+      }
+    },
+    {
+      "name": "Spool Shadow",
+      "values": {
+        "age": 0.52,
+        "wow": 0.43,
+        "flutter": 0.25,
+        "tone": 0.37,
+        "speed": 0,
+        "reverse": 1,
+        "attack": 0.56,
+        "release": 0.73,
+        "delay": 0.32,
+        "reverb": 0.47,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

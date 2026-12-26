@@ -1,0 +1,67 @@
+{
+  "id": "string-desk",
+  "instrument": "strings",
+  "title": "String Desk",
+  "detail": "Ensemble registrations for six sections",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Silver Ribbon",
+      "values": {
+        "ensemble": 0,
+        "violin": 0.82,
+        "viola": 0.61,
+        "cello": 0.35,
+        "bass": 0.12,
+        "horn": 0.09,
+        "trumpet": 0,
+        "attack": 0.29,
+        "release": 0.43,
+        "rate": 0.33,
+        "depth": 0.45,
+        "chorus": 0.53,
+        "reverb": 0.22
+      }
+    },
+    {
+      "name": "Studio Sextet",
+      "values": {
+        "ensemble": 1,
+        "violin": 0.56,
+        "viola": 0.78,
+        "cello": 0.67,
+        "bass": 0.46,
+        "horn": 0.32,
+        "trumpet": 0.18,
+        "attack": 0.17,
+        "release": 0.25,
+        "rate": 0.49,
+        "depth": 0.39,
+        "chorus": 0.36,
+        "reverb": 0.17
+      }
+    },
+    {
+      "name": "Orchestra Pit",
+      "values": {
+        "ensemble": 2,
+        "violin": 0.44,
+        "viola": 0.58,
+        "cello": 0.72,
+        "bass": 0.68,
+        "horn": 0.61,
+        "trumpet": 0.33,
+        "attack": 0.51,
+        "release": 0.63,
+        "rate": 0.23,
+        "depth": 0.56,
+        "chorus": 0.71,
+        "reverb": 0.31
+      }
+    }
+  ],
+  "zones": []
+}

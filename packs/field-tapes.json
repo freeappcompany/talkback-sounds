@@ -1,0 +1,58 @@
+{
+  "id": "field-tapes",
+  "instrument": "reel",
+  "title": "Field Tapes",
+  "detail": "Loop and splice settings for the built-in sources",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Long Journey",
+      "values": {
+        "model": 0,
+        "take": 0,
+        "start": 0.09,
+        "end": 0.9,
+        "speed": 0,
+        "loop": 1,
+        "reverse": 0,
+        "drive": 0.21,
+        "age": 0.26,
+        "wow": 0.28
+      }
+    },
+    {
+      "name": "Cut Backwards",
+      "values": {
+        "model": 1,
+        "take": 1,
+        "start": 0.31,
+        "end": 0.67,
+        "speed": 1,
+        "loop": 1,
+        "reverse": 1,
+        "drive": 0.37,
+        "age": 0.53,
+        "wow": 0.35
+      }
+    },
+    {
+      "name": "Trail Marker",
+      "values": {
+        "model": 2,
+        "take": 2,
+        "start": 0.14,
+        "end": 0.43,
+        "speed": 2,
+        "loop": 0,
+        "reverse": 0,
+        "drive": 0.54,
+        "age": 0.69,
+        "wow": 0.44
+      }
+    }
+  ],
+  "zones": []
+}

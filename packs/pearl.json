@@ -1,0 +1,46 @@
+{
+  "id": "pearl",
+  "instrument": "drums",
+  "title": "Pearl",
+  "detail": "Bright snare and open cymbals",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Ivory Room",
+      "values": {
+        "room": 0.39,
+        "overhead": 0.85,
+        "tune": 2,
+        "decay": 1.02,
+        "drive": 0.12,
+        "model": 2
+      }
+    },
+    {
+      "name": "Small Hours",
+      "values": {
+        "room": 0.16,
+        "overhead": 0.53,
+        "tune": -1,
+        "decay": 0.72,
+        "drive": 0.05,
+        "model": 2
+      }
+    },
+    {
+      "name": "Pearl Crush",
+      "values": {
+        "room": 0.51,
+        "overhead": 0.69,
+        "tune": 0,
+        "decay": 0.98,
+        "drive": 0.69,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

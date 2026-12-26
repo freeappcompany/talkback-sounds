@@ -1,0 +1,55 @@
+{
+  "id": "woodwinds",
+  "instrument": "chamber",
+  "title": "Woodwinds",
+  "detail": "Solo reeds and airy winds",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Principal Wind",
+      "values": {
+        "articulation": 0,
+        "shape": 0,
+        "expression": 0.59,
+        "close": 0.79,
+        "main": 0.63,
+        "hall": 0.21,
+        "width": 0.43,
+        "reverb": 0.19,
+        "model": 2
+      }
+    },
+    {
+      "name": "Wind Chime",
+      "values": {
+        "articulation": 1,
+        "shape": 1,
+        "expression": 0.71,
+        "attack": 0.12,
+        "release": 0.19,
+        "width": 0.74,
+        "hall": 0.54,
+        "reverb": 0.32,
+        "model": 2
+      }
+    },
+    {
+      "name": "Breath of Air",
+      "values": {
+        "articulation": 2,
+        "shape": 1,
+        "expression": 0.48,
+        "attack": 0.69,
+        "release": 0.51,
+        "hall": 0.67,
+        "width": 0.91,
+        "reverb": 0.39,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

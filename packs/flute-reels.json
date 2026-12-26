@@ -1,0 +1,233 @@
+{
+  "credit": "VSCO 2 Community Edition, Versilian Studios and Sam Gossner, with Ivy Audio and Simon Dalzell. Remapped and levelled by Talkback Studio.",
+  "detail": "Orchestral recordings through the tape transport with three playback settings.",
+  "id": "flute-reels",
+  "instrument": "tape",
+  "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/",
+  "presets": [
+    {
+      "name": "Silver Flute Original",
+      "values": {
+        "age": 0.09,
+        "attack": 0.06,
+        "delay": 0,
+        "flutter": 0.11,
+        "model": 0,
+        "output": 0.75,
+        "release": 0.22,
+        "reverb": 0.19,
+        "reverse": 0,
+        "speed": 1,
+        "wow": 0.08
+      }
+    },
+    {
+      "name": "Silver Flute Old Print",
+      "values": {
+        "age": 0.66,
+        "attack": 0.18,
+        "delay": 0.14,
+        "flutter": 0.31,
+        "model": 0,
+        "output": 0.81,
+        "release": 0.41,
+        "reverb": 0.29,
+        "reverse": 0,
+        "speed": 1,
+        "tone": 0.36,
+        "wow": 0.42
+      }
+    },
+    {
+      "name": "Silver Flute Half Speed",
+      "values": {
+        "age": 0.37,
+        "attack": 0.09,
+        "delay": 0.23,
+        "flutter": 0.16,
+        "model": 0,
+        "output": 0.73,
+        "release": 0.48,
+        "reverb": 0.4,
+        "reverse": 0,
+        "speed": 0,
+        "wow": 0.27
+      }
+    }
+  ],
+  "reviewed": true,
+  "source": "https://versilian-studios.com/vsco-community/",
+  "title": "Silver Flute",
+  "variant": 0,
+  "version": 1,
+  "zones": [
+    {
+      "end": 440370,
+      "file": "flute-reels-001.flac",
+      "gain": 16.336,
+      "high": 62,
+      "loud": 74,
+      "low": 36,
+      "root": 60,
+      "soft": 1,
+      "start": 64,
+      "tracking": 0.5
+    },
+    {
+      "end": 895344,
+      "file": "flute-reels-001.flac",
+      "gain": 16.336,
+      "high": 62,
+      "loud": 127,
+      "low": 36,
+      "root": 60,
+      "soft": 75,
+      "start": 440498,
+      "tracking": 0.5
+    },
+    {
+      "end": 1374384,
+      "file": "flute-reels-001.flac",
+      "gain": 8.08,
+      "high": 66,
+      "loud": 74,
+      "low": 63,
+      "root": 64,
+      "soft": 1,
+      "start": 895472,
+      "tracking": 0.5
+    },
+    {
+      "end": 1843540,
+      "file": "flute-reels-001.flac",
+      "gain": 8.08,
+      "high": 66,
+      "loud": 127,
+      "low": 63,
+      "root": 64,
+      "soft": 75,
+      "start": 1374512,
+      "tracking": 0.5
+    },
+    {
+      "end": 2294595,
+      "file": "flute-reels-001.flac",
+      "gain": 3.957,
+      "high": 70,
+      "loud": 74,
+      "low": 67,
+      "root": 69,
+      "soft": 1,
+      "start": 1843668,
+      "tracking": 0.5
+    },
+    {
+      "end": 2755567,
+      "file": "flute-reels-001.flac",
+      "gain": 3.957,
+      "high": 70,
+      "loud": 127,
+      "low": 67,
+      "root": 69,
+      "soft": 75,
+      "start": 2294723,
+      "tracking": 0.5
+    },
+    {
+      "end": 3209262,
+      "file": "flute-reels-001.flac",
+      "gain": 0.204,
+      "high": 74,
+      "loud": 74,
+      "low": 71,
+      "root": 72,
+      "soft": 1,
+      "start": 2755695,
+      "tracking": 0.5
+    },
+    {
+      "end": 3632533,
+      "file": "flute-reels-001.flac",
+      "gain": 0.204,
+      "high": 74,
+      "loud": 127,
+      "low": 71,
+      "root": 72,
+      "soft": 75,
+      "start": 3209390,
+      "tracking": 0.5
+    },
+    {
+      "end": 4064428,
+      "file": "flute-reels-001.flac",
+      "gain": 1.881,
+      "high": 78,
+      "loud": 74,
+      "low": 75,
+      "root": 76,
+      "soft": 1,
+      "start": 3632661,
+      "tracking": 0.5
+    },
+    {
+      "end": 4472660,
+      "file": "flute-reels-001.flac",
+      "gain": 1.881,
+      "high": 78,
+      "loud": 127,
+      "low": 75,
+      "root": 76,
+      "soft": 75,
+      "start": 4064556,
+      "tracking": 0.5
+    },
+    {
+      "end": 5049486,
+      "file": "flute-reels-001.flac",
+      "gain": -0.154,
+      "high": 82,
+      "loud": 74,
+      "low": 79,
+      "root": 81,
+      "soft": 1,
+      "start": 4472788,
+      "tracking": 0.5
+    },
+    {
+      "end": 5407420,
+      "file": "flute-reels-001.flac",
+      "gain": -0.154,
+      "high": 82,
+      "loud": 127,
+      "low": 79,
+      "root": 81,
+      "soft": 75,
+      "start": 5049614,
+      "tracking": 0.5
+    },
+    {
+      "end": 5822675,
+      "file": "flute-reels-001.flac",
+      "gain": -0.908,
+      "high": 84,
+      "loud": 74,
+      "low": 83,
+      "root": 84,
+      "soft": 1,
+      "start": 5407548,
+      "tracking": 0.5
+    },
+    {
+      "end": 6219814,
+      "file": "flute-reels-001.flac",
+      "gain": -0.908,
+      "high": 84,
+      "loud": 127,
+      "low": 83,
+      "root": 84,
+      "soft": 75,
+      "start": 5822803,
+      "tracking": 0.5
+    }
+  ]
+}

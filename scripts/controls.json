@@ -1,0 +1,1121 @@
+{
+  "acoustic" : {
+    "body" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "humanize" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Steel",
+        "Nylon"
+      ],
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "pick" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "quality" : {
+      "choices" : [
+        "Major",
+        "Minor",
+        "7th",
+        "Maj 7",
+        "Min 7",
+        "Sus 4"
+      ],
+      "integer" : true,
+      "max" : 5,
+      "min" : 0
+    },
+    "room" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "root" : {
+      "choices" : [
+        "C",
+        "C♯",
+        "D",
+        "E♭",
+        "E",
+        "F",
+        "F♯",
+        "G",
+        "A♭",
+        "A",
+        "B♭",
+        "B"
+      ],
+      "integer" : true,
+      "max" : 11,
+      "min" : 0
+    },
+    "strum" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "style" : {
+      "choices" : [
+        "Strum",
+        "Pick",
+        "Mute"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "width" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "bass" : {
+    "blend" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "bridge" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "comp" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "finish" : {
+      "choices" : [
+        "Seafoam",
+        "Garnet",
+        "Blonde"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "neck" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "noise" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "technique" : {
+      "choices" : [
+        "Finger",
+        "Pick",
+        "Vintage"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "tone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "chamber" : {
+    "articulation" : {
+      "choices" : [
+        "Legato",
+        "Short",
+        "Swell"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "attack" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "close" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "expression" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "hall" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "main" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Strings",
+        "Brass",
+        "Winds",
+        "Full"
+      ],
+      "integer" : true,
+      "max" : 3,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "release" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "shape" : {
+      "choices" : [
+        "Solo",
+        "Ensemble"
+      ],
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "width" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "clav" : {
+    "auto" : {
+      "choices" : [
+        "Manual",
+        "Auto"
+      ],
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "brilliant" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "damper" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "medium" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Neck",
+        "Bridge",
+        "Both",
+        "Split"
+      ],
+      "integer" : true,
+      "max" : 3,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "soft" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "tone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "treble" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "tremolo" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "wah" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "drums" : {
+    "decay" : {
+      "integer" : false,
+      "max" : 1.4285714285714286,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "overhead" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "room" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tune" : {
+      "integer" : false,
+      "max" : 12,
+      "min" : -12
+    }
+  },
+  "electric" : {
+    "bass" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "chorus" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "chorusMix" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "chorusRate" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "driveGain" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drivePedal" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "driveTone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "echo" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "echoMix" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "echoTime" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Stage 73",
+        "Reed 200",
+        "Pianet T",
+        "Grand 80"
+      ],
+      "integer" : true,
+      "max" : 3,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "phaser" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "phaserDepth" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "phaserRate" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "spring" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "springDecay" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "springMix" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "treble" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tremolo" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "tremoloDepth" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tremoloSpeed" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "voicing" : {
+      "choices" : [
+        "Direct",
+        "Combo",
+        "Cabinet"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    }
+  },
+  "glass" : {
+    "delay" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "density" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drift" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "freeze" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Crystal",
+        "Air",
+        "Dust",
+        "Ice"
+      ],
+      "integer" : true,
+      "max" : 3,
+      "min" : 0
+    },
+    "motion" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "pitch" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "position" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "size" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "spread" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "width" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "kit" : {
+    "bank" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "decay" : {
+      "integer" : false,
+      "max" : 4,
+      "min" : 0.1
+    },
+    "hat" : {
+      "integer" : true,
+      "max" : 34,
+      "min" : 0
+    },
+    "kick" : {
+      "integer" : true,
+      "max" : 34,
+      "min" : 0
+    },
+    "snare" : {
+      "integer" : true,
+      "max" : 34,
+      "min" : 0
+    },
+    "tom" : {
+      "integer" : true,
+      "max" : 34,
+      "min" : 0
+    },
+    "tune" : {
+      "integer" : false,
+      "max" : 24,
+      "min" : -24
+    }
+  },
+  "pianos" : {
+    "age" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "close" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "closeMute" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "closeSolo" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "damper" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "damping" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "decay" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "felt" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "hammers" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "highCut" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "keyRelease" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "lowCut" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Studio Grand",
+        "Midnight Grand",
+        "The Upright",
+        "Old Town"
+      ],
+      "integer" : true,
+      "max" : 3,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "pedal" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "player" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "playerMute" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "playerSolo" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "preDelay" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "resonance" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "room" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "roomMute" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "roomSize" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "roomSolo" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "sympathetic" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tape" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "touch" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tuning" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "width" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "reel" : {
+    "age" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "end" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "loop" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Clean",
+        "Warm",
+        "Worn"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverse" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "speed" : {
+      "choices" : [
+        "7½ ips",
+        "15 ips",
+        "30 ips"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "start" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "take" : {
+      "choices" : [
+        "Field take",
+        "Vocal texture",
+        "Room tone"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "wow" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "strings" : {
+    "attack" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "bass" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "cello" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "chorus" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "depth" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "ensemble" : {
+      "choices" : [
+        "I",
+        "II",
+        "III"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "horn" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "rate" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "release" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "trumpet" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "viola" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "violin" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "tape" : {
+    "age" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "attack" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "delay" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "flutter" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Flutes",
+        "Choir",
+        "Strings"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "release" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverse" : {
+      "choices" : [
+        "Forward",
+        "Reverse"
+      ],
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "speed" : {
+      "choices" : [
+        "½",
+        "1×",
+        "2×"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "tone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "wow" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
+  "tonewheel" : {
+    "click" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "leakage" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "lower0" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower1" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower2" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower3" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower4" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower5" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower6" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower7" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "lower8" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "percFast" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "percSoft" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "percThird" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "percussion" : {
+      "integer" : true,
+      "max" : 1,
+      "min" : 0
+    },
+    "reverb" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "speed" : {
+      "choices" : [
+        "Slow",
+        "Brake",
+        "Fast"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "split" : {
+      "integer" : true,
+      "max" : 127,
+      "min" : 0
+    },
+    "upper0" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper1" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper2" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper3" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper4" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper5" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper6" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper7" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    },
+    "upper8" : {
+      "integer" : true,
+      "max" : 8,
+      "min" : 0
+    }
+  }
+}

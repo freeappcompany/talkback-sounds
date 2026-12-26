@@ -1,0 +1,202 @@
+[
+  {
+    "articulations" : [
+      "Beater",
+      "Heel"
+    ],
+    "key" : 36,
+    "models" : [
+      "22″ Maple",
+      "20″ Birch",
+      "24″ Vintage"
+    ],
+    "name" : "Kick",
+    "secondaryKeys" : [
+      {
+        "articulation" : 1,
+        "note" : 35
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Center",
+      "Rim",
+      "Stick"
+    ],
+    "key" : 38,
+    "models" : [
+      "14″ Black Brass",
+      "14″ Maple",
+      "13″ Steel"
+    ],
+    "name" : "Snare",
+    "secondaryKeys" : [
+      {
+        "articulation" : 2,
+        "note" : 37
+      },
+      {
+        "articulation" : 1,
+        "note" : 40
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Center",
+      "Rim"
+    ],
+    "key" : 50,
+    "models" : [
+      "10″ Maple",
+      "10″ Birch",
+      "12″ Mahogany"
+    ],
+    "name" : "High tom",
+    "secondaryKeys" : [
+
+    ]
+  },
+  {
+    "articulations" : [
+      "Center",
+      "Rim"
+    ],
+    "key" : 47,
+    "models" : [
+      "12″ Maple",
+      "12″ Birch",
+      "13″ Mahogany"
+    ],
+    "name" : "Mid tom",
+    "secondaryKeys" : [
+      {
+        "articulation" : 0,
+        "note" : 48
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Center",
+      "Rim"
+    ],
+    "key" : 45,
+    "models" : [
+      "16″ Maple",
+      "16″ Birch",
+      "18″ Mahogany"
+    ],
+    "name" : "Floor tom",
+    "secondaryKeys" : [
+      {
+        "articulation" : 0,
+        "note" : 41
+      },
+      {
+        "articulation" : 0,
+        "note" : 43
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Closed",
+      "Open",
+      "Foot"
+    ],
+    "key" : 42,
+    "models" : [
+      "14″ Studio Hats",
+      "13″ Dark Hats",
+      "15″ Thin Hats"
+    ],
+    "name" : "Hi-hat",
+    "secondaryKeys" : [
+      {
+        "articulation" : 2,
+        "note" : 44
+      },
+      {
+        "articulation" : 1,
+        "note" : 46
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Edge",
+      "Bow"
+    ],
+    "key" : 49,
+    "models" : [
+      "18″ Thin Crash",
+      "16″ Bright Crash",
+      "18″ Dark Crash"
+    ],
+    "name" : "Left crash",
+    "secondaryKeys" : [
+      {
+        "articulation" : 1,
+        "note" : 52
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Edge",
+      "Bow"
+    ],
+    "key" : 57,
+    "models" : [
+      "17″ Med Crash",
+      "18″ Deep Crash",
+      "19″ Thin Crash"
+    ],
+    "name" : "Right crash",
+    "secondaryKeys" : [
+
+    ]
+  },
+  {
+    "articulations" : [
+      "Bow",
+      "Bell",
+      "Edge"
+    ],
+    "key" : 51,
+    "models" : [
+      "21″ Studio Ride",
+      "22″ Jazz Ride",
+      "20″ Dry Ride"
+    ],
+    "name" : "Ride",
+    "secondaryKeys" : [
+      {
+        "articulation" : 1,
+        "note" : 53
+      },
+      {
+        "articulation" : 2,
+        "note" : 59
+      }
+    ]
+  },
+  {
+    "articulations" : [
+      "Edge",
+      "Bow"
+    ],
+    "key" : 55,
+    "models" : [
+      "10″ Splash",
+      "8″ Splash",
+      "12″ Splash"
+    ],
+    "name" : "Splash",
+    "secondaryKeys" : [
+
+    ]
+  }
+]

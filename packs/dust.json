@@ -1,0 +1,58 @@
+{
+  "id": "dust",
+  "instrument": "glass",
+  "title": "Dust",
+  "detail": "Scattered grains with rough edges",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Graphite",
+      "values": {
+        "position": 0.38,
+        "spread": 0.23,
+        "size": 0.11,
+        "density": 0.84,
+        "pitch": 0.27,
+        "drift": 0.36,
+        "motion": 0.39,
+        "delay": 0.21,
+        "reverb": 0.32,
+        "model": 2
+      }
+    },
+    {
+      "name": "Slow Shutter",
+      "values": {
+        "position": 0.71,
+        "spread": 0.39,
+        "size": 0.79,
+        "density": 0.62,
+        "pitch": 0.43,
+        "drift": 0.51,
+        "motion": 0.1,
+        "width": 0.83,
+        "reverb": 0.4,
+        "model": 2
+      }
+    },
+    {
+      "name": "Underfoot",
+      "values": {
+        "position": 0.09,
+        "spread": 0.87,
+        "size": 0.23,
+        "density": 0.35,
+        "pitch": 0.12,
+        "drift": 0.67,
+        "motion": 0.62,
+        "delay": 0.29,
+        "reverb": 0.17,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

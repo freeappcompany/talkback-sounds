@@ -1,0 +1,58 @@
+{
+  "id": "midnight-grand",
+  "instrument": "pianos",
+  "title": "Midnight Grand",
+  "detail": "Blue Hour · Intimate felt grand",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Pencil Marks",
+      "values": {
+        "tone": 0.34,
+        "felt": 0.86,
+        "hammers": 0.16,
+        "touch": 0.34,
+        "keyRelease": 0.76,
+        "player": 0.83,
+        "room": 0.26,
+        "width": 0.52,
+        "reverb": 0.085,
+        "model": 1
+      }
+    },
+    {
+      "name": "Lantern Room",
+      "values": {
+        "tone": 0.41,
+        "felt": 0.68,
+        "pedal": 0.55,
+        "sympathetic": 0.64,
+        "roomSize": 0.81,
+        "damping": 0.72,
+        "reverb": 0.37,
+        "decay": 0.6,
+        "tape": 0.31,
+        "model": 1
+      }
+    },
+    {
+      "name": "Winter Waltz",
+      "values": {
+        "tone": 0.49,
+        "felt": 0.55,
+        "tuning": 0.39,
+        "age": 0.34,
+        "damper": 0.62,
+        "close": 0.59,
+        "room": 0.45,
+        "width": 0.72,
+        "reverb": 0.22,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

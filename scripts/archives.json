@@ -1,0 +1,58 @@
+{
+  "keys.zip": {
+    "url": "https://versilian-studios.com/Distro/VCSL_Keys.zip",
+    "sha256": "2e91c9aa7b16d936f035963149df1fe4cbd65911116fb3e3ea6daca52e92024b"
+  },
+  "upright.7z": {
+    "url": "https://freepats.zenvoid.org/Piano/UprightPianoKW/UprightPianoKW-SFZ+FLAC-20220221.7z",
+    "sha256": "3a66da3b25a2fd9499d90bcf09f1aee4431825796e249361b48af59b1201e703"
+  },
+  "nylon.7z": {
+    "url": "https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SFZ+FLAC-20190618.7z",
+    "sha256": "903916921a21662d2237ade7f0e98e55de93cb7b86da219e4e10f4ad385b8f5e"
+  },
+  "virtuosity.zip": {
+    "url": "https://github.com/sfzinstruments/virtuosity_drums/releases/download/v0.925/Virtuosity_Drums_v0.925.zip",
+    "sha256": "c6c5d0fe11a394e94be3146a950c3377ec102cb57d189d5a23cec26183d1963a"
+  },
+  "basses.zip": {
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/releases/download/v1.002/Black_And_Blue_Basses_1002.zip",
+    "sha256": "cf77fc782abf996826fe75cfd948d356968de7c8b967c471c6a433835d2b4f55"
+  },
+  "snares.zip": {
+    "url": "https://github.com/sfzinstruments/karoryfer.frankensnare/releases/download/v2.100/Frankensnare_2100.zip",
+    "sha256": "03defbfbc5232a5eafa69e839e43b33f8e0746ea9a098fc2b4f411e8112a732a"
+  },
+  "rusty.zip": {
+    "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/releases/download/v1.100/Big_Rusty_Drums_1100.zip",
+    "sha256": "d4a9990acd19376d91ce446dae415c81428728b5adebb6a88eddbb3a6aac8744"
+  },
+  "dry.zip": {
+    "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii/releases/download/v1.001/Karoryfer_Gogodze_Phu_vol_II.v1.001.zip",
+    "sha256": "3ff7728f82001af2144e42d94c29770cded57389018e27d4a281f1a0496f7d49"
+  },
+  "brush.zip": {
+    "url": "https://github.com/sfzinstruments/karoryfer.swirly-drums/releases/download/v1.104/Swirly.Drums_1104.zip",
+    "sha256": "dbeb1ad04052da1bada490ced8cc7d9fdd3b21ea90f7c6020269968b70f836c3"
+  },
+  "sal.tar.gz": {
+    "url": "https://freepats.zenvoid.org/Piano/SalamanderGrandPiano/SalamanderGrandPiano-SFZ+FLAC-V3+20200602.tar.gz",
+    "sha256": "b7760e168494cf095344e217b0af013fc449ad033abbbdf1c65211cf11dc038b"
+  },
+  "vowela.zip": {
+    "url": "https://github.com/thepok/epic-choir/releases/download/v1.0/epic-choir-v1.0-A.zip",
+    "sha256": "a0ab193e78f45a9e8925280bc19b6dfee215b87f968481d14fd3dcbb2d58b7cf"
+  },
+  "vowelb.zip": {
+    "url": "https://github.com/thepok/epic-choir/releases/download/v1.0/epic-choir-v1.0-B.zip",
+    "sha256": "3f78e9b59018dc2ef45bb30d1b57cb68f22768d15e1f1c1a4f93d0b5e4b3002f"
+  },
+  "vowels.zip": {
+    "url": "https://github.com/thepok/epic-choir/releases/download/v1.0/epic-choir-v1.0-S.zip",
+    "sha256": "06943e75d638ccaf630eedff51cf177fe5bbd87b4ce7fe799c4db46b8df48209"
+  },
+  "vowelt.zip": {
+    "url": "https://github.com/thepok/epic-choir/releases/download/v1.0/epic-choir-v1.0-T.zip",
+    "sha256": "72a8cbe9e7ee8e99a49ad0e771c70b4bcd0b7ac6f23cfd75bf8376c03257a26f"
+  }
+}

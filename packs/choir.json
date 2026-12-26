@@ -1,0 +1,58 @@
+{
+  "id": "choir",
+  "instrument": "tape",
+  "title": "Choir",
+  "detail": "Vintage mixed voices",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Tape Cathedral",
+      "values": {
+        "age": 0.34,
+        "wow": 0.28,
+        "flutter": 0.11,
+        "tone": 0.46,
+        "attack": 0.47,
+        "release": 0.65,
+        "speed": 1,
+        "delay": 0.12,
+        "reverb": 0.58,
+        "model": 1
+      }
+    },
+    {
+      "name": "Double Time Choir",
+      "values": {
+        "age": 0.62,
+        "wow": 0.49,
+        "flutter": 0.24,
+        "tone": 0.38,
+        "speed": 2,
+        "attack": 0.12,
+        "release": 0.27,
+        "delay": 0.33,
+        "reverb": 0.26,
+        "model": 1
+      }
+    },
+    {
+      "name": "Basement Choir",
+      "values": {
+        "age": 0.75,
+        "wow": 0.35,
+        "flutter": 0.43,
+        "tone": 0.34,
+        "speed": 0,
+        "reverse": 1,
+        "attack": 0.31,
+        "release": 0.44,
+        "reverb": 0.19,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

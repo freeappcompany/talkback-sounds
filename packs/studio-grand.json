@@ -1,0 +1,56 @@
+{
+  "id": "studio-grand",
+  "instrument": "pianos",
+  "title": "Studio Grand",
+  "detail": "Live Room A · Concert grand",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Bench Perspective",
+      "values": {
+        "player": 0.86,
+        "room": 0.33,
+        "close": 0.5,
+        "felt": 0.21,
+        "touch": 0.47,
+        "width": 0.68,
+        "reverb": 0.12,
+        "resonance": 0.47,
+        "model": 0
+      }
+    },
+    {
+      "name": "Glass Lid",
+      "values": {
+        "player": 0.31,
+        "room": 0.52,
+        "close": 0.84,
+        "tone": 0.71,
+        "hammers": 0.68,
+        "age": 0.04,
+        "width": 0.92,
+        "reverb": 0.17,
+        "model": 0
+      }
+    },
+    {
+      "name": "Fourth Row",
+      "values": {
+        "player": 0.32,
+        "room": 0.8,
+        "close": 0.58,
+        "felt": 0.24,
+        "roomSize": 0.75,
+        "decay": 0.46,
+        "reverb": 0.23,
+        "preDelay": 0.33,
+        "sympathetic": 0.65,
+        "model": 0
+      }
+    }
+  ],
+  "zones": []
+}

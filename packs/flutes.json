@@ -1,0 +1,58 @@
+{
+  "id": "flutes",
+  "instrument": "tape",
+  "title": "Flutes",
+  "detail": "Airy sustained flute tapes",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Library Flutes",
+      "values": {
+        "age": 0.23,
+        "wow": 0.24,
+        "flutter": 0.13,
+        "tone": 0.61,
+        "release": 0.21,
+        "attack": 0.13,
+        "speed": 1,
+        "reverse": 0,
+        "reverb": 0.27,
+        "model": 0
+      }
+    },
+    {
+      "name": "Backward Breath",
+      "values": {
+        "age": 0.51,
+        "wow": 0.36,
+        "flutter": 0.28,
+        "tone": 0.47,
+        "attack": 0.51,
+        "speed": 1,
+        "reverse": 1,
+        "delay": 0.35,
+        "reverb": 0.34,
+        "model": 0
+      }
+    },
+    {
+      "name": "Half Speed Wind",
+      "values": {
+        "age": 0.61,
+        "wow": 0.21,
+        "flutter": 0.36,
+        "tone": 0.57,
+        "attack": 0.19,
+        "speed": 0,
+        "reverse": 0,
+        "delay": 0.19,
+        "reverb": 0.21,
+        "model": 0
+      }
+    }
+  ],
+  "zones": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "rotary-cabinet",
+  "instrument": "tonewheel",
+  "title": "Rotary Cabinet",
+  "detail": "Slow, stopped and fast rotor settings",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Cabinet Slow",
+      "values": {
+        "upper0": 8,
+        "upper1": 4,
+        "upper2": 8,
+        "upper3": 3,
+        "upper5": 2,
+        "upper6": 1,
+        "speed": 0,
+        "click": 0.26,
+        "leakage": 0.32,
+        "drive": 0.35,
+        "reverb": 0.27
+      }
+    },
+    {
+      "name": "Brake Light",
+      "values": {
+        "upper0": 7,
+        "upper1": 0,
+        "upper2": 8,
+        "upper3": 6,
+        "upper5": 4,
+        "upper8": 3,
+        "speed": 1,
+        "click": 0.61,
+        "leakage": 0.17,
+        "percussion": 1,
+        "percFast": 0,
+        "drive": 0.14,
+        "reverb": 0.12
+      }
+    },
+    {
+      "name": "Spinning Brass",
+      "values": {
+        "upper0": 8,
+        "upper1": 8,
+        "upper2": 7,
+        "upper3": 7,
+        "upper4": 6,
+        "upper5": 4,
+        "upper7": 3,
+        "upper8": 4,
+        "speed": 2,
+        "click": 0.35,
+        "leakage": 0.25,
+        "drive": 0.68,
+        "reverb": 0.32
+      }
+    }
+  ],
+  "zones": []
+}

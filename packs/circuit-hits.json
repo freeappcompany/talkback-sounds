@@ -1,0 +1,49 @@
+{
+  "id": "circuit-hits",
+  "instrument": "kit",
+  "title": "Circuit Hits",
+  "detail": "Electronic kicks, hats and snares",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Jack Leads",
+      "values": {
+        "kick": 4,
+        "snare": 6,
+        "hat": 5,
+        "tom": 3,
+        "decay": 0.87,
+        "tune": -1,
+        "bank": 0
+      }
+    },
+    {
+      "name": "Taxi Light",
+      "values": {
+        "kick": 7,
+        "snare": 1,
+        "hat": 8,
+        "tom": 2,
+        "decay": 0.62,
+        "tune": 1,
+        "bank": 0
+      }
+    },
+    {
+      "name": "Patch Cable",
+      "values": {
+        "kick": 6,
+        "snare": 7,
+        "hat": 2,
+        "tom": 4,
+        "decay": 1.27,
+        "tune": -2,
+        "bank": 0
+      }
+    }
+  ],
+  "zones": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "grand-80",
+  "instrument": "electric",
+  "title": "Grand 80",
+  "detail": "Electric grand with a percussive edge",
+  "variant": 3,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Dawn Chorus",
+      "values": {
+        "drive": 0.13,
+        "bass": 0.43,
+        "treble": 0.66,
+        "voicing": 0,
+        "chorus": 1,
+        "chorusRate": 0.27,
+        "chorusMix": 0.35,
+        "echo": 0,
+        "spring": 1,
+        "springMix": 0.14,
+        "model": 3
+      }
+    },
+    {
+      "name": "Spotlight Grand",
+      "values": {
+        "drive": 0.24,
+        "bass": 0.56,
+        "treble": 0.81,
+        "voicing": 1,
+        "tremolo": 0,
+        "spring": 0,
+        "chorus": 0,
+        "model": 3
+      }
+    },
+    {
+      "name": "Interstate",
+      "values": {
+        "drive": 0.4,
+        "bass": 0.51,
+        "treble": 0.47,
+        "voicing": 2,
+        "echo": 1,
+        "echoTime": 0.59,
+        "echoMix": 0.32,
+        "phaser": 1,
+        "phaserRate": 0.11,
+        "phaserDepth": 0.32,
+        "model": 3
+      }
+    }
+  ],
+  "zones": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ocean",
+  "instrument": "drums",
+  "title": "Ocean",
+  "detail": "Tight toms and a dry kick",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Ocean Dry",
+      "values": {
+        "room": 0.07,
+        "overhead": 0.48,
+        "tune": 1,
+        "decay": 0.61,
+        "drive": 0.14,
+        "model": 1
+      }
+    },
+    {
+      "name": "Soundcheck",
+      "values": {
+        "room": 0.27,
+        "overhead": 0.7,
+        "tune": 0,
+        "decay": 0.88,
+        "drive": 0.11,
+        "model": 1
+      }
+    },
+    {
+      "name": "Harbour Hall",
+      "values": {
+        "room": 0.57,
+        "overhead": 0.78,
+        "tune": -2,
+        "decay": 1.15,
+        "drive": 0.22,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

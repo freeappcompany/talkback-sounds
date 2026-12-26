@@ -1,0 +1,55 @@
+{
+  "id": "old-flatwounds",
+  "instrument": "bass",
+  "title": "Old Flatwounds",
+  "detail": "Muted plucks with a mellow tone",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "The Rec Room",
+      "values": {
+        "neck": 0.89,
+        "bridge": 0.1,
+        "tone": 0.23,
+        "drive": 0.29,
+        "comp": 0.2,
+        "blend": 0.8,
+        "noise": 0.17,
+        "technique": 2,
+        "finish": 2
+      }
+    },
+    {
+      "name": "Car Radio",
+      "values": {
+        "neck": 0.71,
+        "bridge": 0.51,
+        "tone": 0.46,
+        "drive": 0.58,
+        "comp": 0.53,
+        "blend": 0.91,
+        "noise": 0.22,
+        "technique": 2,
+        "finish": 2
+      }
+    },
+    {
+      "name": "Palm of the Hand",
+      "values": {
+        "neck": 0.74,
+        "bridge": 0.26,
+        "tone": 0.36,
+        "drive": 0.08,
+        "comp": 0.24,
+        "blend": 0.09,
+        "noise": 0.45,
+        "technique": 2,
+        "finish": 2
+      }
+    }
+  ],
+  "zones": []
+}

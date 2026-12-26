@@ -1,0 +1,79 @@
+{
+  "id": "console",
+  "instrument": "tonewheel",
+  "title": "Console",
+  "detail": "Two manuals with separate registrations",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Blue Chapel",
+      "values": {
+        "upper0": 8,
+        "upper1": 5,
+        "upper2": 8,
+        "upper3": 4,
+        "upper4": 3,
+        "upper5": 0,
+        "upper6": 0,
+        "upper7": 0,
+        "upper8": 2,
+        "lower0": 7,
+        "lower1": 0,
+        "lower2": 8,
+        "lower3": 3,
+        "click": 0.18,
+        "leakage": 0.19,
+        "speed": 0,
+        "percussion": 0,
+        "reverb": 0.42
+      }
+    },
+    {
+      "name": "Jazz Club Trio",
+      "values": {
+        "upper0": 8,
+        "upper1": 8,
+        "upper2": 8,
+        "upper3": 0,
+        "upper4": 0,
+        "upper5": 0,
+        "upper6": 0,
+        "upper7": 0,
+        "upper8": 0,
+        "lower0": 8,
+        "lower2": 6,
+        "click": 0.37,
+        "speed": 0,
+        "percussion": 1,
+        "percFast": 1,
+        "percThird": 1,
+        "drive": 0.23
+      }
+    },
+    {
+      "name": "All Stops Out",
+      "values": {
+        "upper0": 8,
+        "upper1": 8,
+        "upper2": 8,
+        "upper3": 8,
+        "upper4": 8,
+        "upper5": 8,
+        "upper6": 8,
+        "upper7": 8,
+        "upper8": 8,
+        "speed": 2,
+        "click": 0.58,
+        "leakage": 0.36,
+        "drive": 0.49,
+        "percussion": 0,
+        "reverb": 0.18,
+        "output": 0.61
+      }
+    }
+  ],
+  "zones": []
+}

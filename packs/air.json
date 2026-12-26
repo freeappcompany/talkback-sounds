@@ -1,0 +1,57 @@
+{
+  "id": "air",
+  "instrument": "glass",
+  "title": "Air",
+  "detail": "Breath and shifting harmonics",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Open Window",
+      "values": {
+        "position": 0.34,
+        "spread": 0.7,
+        "size": 0.61,
+        "density": 0.65,
+        "drift": 0.48,
+        "motion": 0.23,
+        "width": 0.79,
+        "delay": 0.13,
+        "reverb": 0.55,
+        "model": 1
+      }
+    },
+    {
+      "name": "Heat Mirage",
+      "values": {
+        "position": 0.82,
+        "spread": 0.42,
+        "size": 0.86,
+        "density": 0.77,
+        "pitch": 0.67,
+        "drift": 0.2,
+        "motion": 0.14,
+        "width": 0.92,
+        "reverb": 0.37,
+        "model": 1
+      }
+    },
+    {
+      "name": "Pinwheel",
+      "values": {
+        "position": 0.17,
+        "spread": 0.64,
+        "size": 0.12,
+        "density": 0.41,
+        "drift": 0.8,
+        "motion": 0.7,
+        "delay": 0.37,
+        "reverb": 0.31,
+        "model": 1
+      }
+    }
+  ],
+  "zones": []
+}

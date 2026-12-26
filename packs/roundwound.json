@@ -1,0 +1,55 @@
+{
+  "id": "roundwound",
+  "instrument": "bass",
+  "title": "Roundwound",
+  "detail": "Fingerstyle · Neck and bridge pickups",
+  "variant": 0,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Pocket DI",
+      "values": {
+        "neck": 0.9,
+        "bridge": 0.42,
+        "tone": 0.46,
+        "drive": 0.14,
+        "comp": 0.37,
+        "blend": 0.18,
+        "noise": 0.15,
+        "technique": 0,
+        "finish": 0
+      }
+    },
+    {
+      "name": "Fret Noise",
+      "values": {
+        "neck": 0.47,
+        "bridge": 0.82,
+        "tone": 0.73,
+        "drive": 0.34,
+        "comp": 0.29,
+        "blend": 0.53,
+        "noise": 0.71,
+        "technique": 0,
+        "finish": 0
+      }
+    },
+    {
+      "name": "Big Bottom",
+      "values": {
+        "neck": 0.96,
+        "bridge": 0.21,
+        "tone": 0.34,
+        "drive": 0.43,
+        "comp": 0.53,
+        "blend": 0.78,
+        "noise": 0.15,
+        "technique": 0,
+        "finish": 0
+      }
+    }
+  ],
+  "zones": []
+}

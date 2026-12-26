@@ -1,0 +1,181 @@
+{
+  "credit": "VSCO 2 Community Edition, Versilian Studios and Sam Gossner, with Ivy Audio and Simon Dalzell. Remapped and levelled by Talkback Studio.",
+  "detail": "Orchestral recordings through the tape transport with three playback settings.",
+  "id": "vibrato-reels",
+  "instrument": "tape",
+  "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/",
+  "presets": [
+    {
+      "name": "Flute Vibrato Original",
+      "values": {
+        "age": 0.09,
+        "attack": 0.06,
+        "delay": 0,
+        "flutter": 0.11,
+        "model": 0,
+        "output": 0.75,
+        "release": 0.22,
+        "reverb": 0.19,
+        "reverse": 0,
+        "speed": 1,
+        "wow": 0.08
+      }
+    },
+    {
+      "name": "Flute Vibrato Old Print",
+      "values": {
+        "age": 0.66,
+        "attack": 0.18,
+        "delay": 0.14,
+        "flutter": 0.31,
+        "model": 0,
+        "output": 0.81,
+        "release": 0.41,
+        "reverb": 0.29,
+        "reverse": 0,
+        "speed": 1,
+        "tone": 0.36,
+        "wow": 0.42
+      }
+    },
+    {
+      "name": "Flute Vibrato Half Speed",
+      "values": {
+        "age": 0.37,
+        "attack": 0.09,
+        "delay": 0.23,
+        "flutter": 0.16,
+        "model": 0,
+        "output": 0.73,
+        "release": 0.48,
+        "reverb": 0.4,
+        "reverse": 0,
+        "speed": 0,
+        "wow": 0.27
+      }
+    }
+  ],
+  "reviewed": true,
+  "source": "https://versilian-studios.com/vsco-community/",
+  "title": "Flute Vibrato",
+  "variant": 0,
+  "version": 1,
+  "zones": [
+    {
+      "end": 347979,
+      "file": "vibrato-reels-001.flac",
+      "gain": 11.46,
+      "high": 62,
+      "loud": 127,
+      "low": 36,
+      "root": 60,
+      "soft": 1,
+      "start": 64,
+      "tracking": 0.5
+    },
+    {
+      "end": 815007,
+      "file": "vibrato-reels-001.flac",
+      "gain": 8.423,
+      "high": 66,
+      "loud": 127,
+      "low": 63,
+      "root": 64,
+      "soft": 1,
+      "start": 348107,
+      "tracking": 0.5
+    },
+    {
+      "end": 1167880,
+      "file": "vibrato-reels-001.flac",
+      "gain": 7.864,
+      "high": 70,
+      "loud": 127,
+      "low": 67,
+      "root": 69,
+      "soft": 1,
+      "start": 815135,
+      "tracking": 0.5
+    },
+    {
+      "alternate": 0,
+      "alternates": 2,
+      "end": 1502871,
+      "file": "vibrato-reels-001.flac",
+      "gain": 6.301,
+      "high": 74,
+      "loud": 127,
+      "low": 71,
+      "root": 72,
+      "soft": 1,
+      "start": 1168008,
+      "tracking": 0.5
+    },
+    {
+      "alternate": 1,
+      "alternates": 2,
+      "end": 1859645,
+      "file": "vibrato-reels-001.flac",
+      "gain": 6.301,
+      "high": 74,
+      "loud": 127,
+      "low": 71,
+      "root": 72,
+      "soft": 1,
+      "start": 1502999,
+      "tracking": 0.5
+    },
+    {
+      "alternate": 0,
+      "alternates": 2,
+      "end": 2217117,
+      "file": "vibrato-reels-001.flac",
+      "gain": 3.732,
+      "high": 78,
+      "loud": 127,
+      "low": 75,
+      "root": 76,
+      "soft": 1,
+      "start": 1859773,
+      "tracking": 0.5
+    },
+    {
+      "alternate": 1,
+      "alternates": 2,
+      "end": 2521960,
+      "file": "vibrato-reels-001.flac",
+      "gain": 3.732,
+      "high": 78,
+      "loud": 127,
+      "low": 75,
+      "root": 76,
+      "soft": 1,
+      "start": 2217245,
+      "tracking": 0.5
+    },
+    {
+      "end": 2845695,
+      "file": "vibrato-reels-001.flac",
+      "gain": 3.631,
+      "high": 82,
+      "loud": 127,
+      "low": 79,
+      "root": 81,
+      "soft": 1,
+      "start": 2522088,
+      "tracking": 0.5
+    },
+    {
+      "end": 3167537,
+      "file": "vibrato-reels-001.flac",
+      "gain": -2.257,
+      "high": 84,
+      "loud": 127,
+      "low": 83,
+      "root": 84,
+      "soft": 1,
+      "start": 2845823,
+      "tracking": 0.5
+    }
+  ]
+}

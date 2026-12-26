@@ -1,0 +1,57 @@
+{
+  "id": "loft-upright",
+  "instrument": "pianos",
+  "title": "The Upright",
+  "detail": "The Loft · Close, woody upright",
+  "variant": 2,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Practice Room",
+      "values": {
+        "tone": 0.55,
+        "close": 0.88,
+        "player": 0.52,
+        "room": 0.27,
+        "width": 0.3,
+        "keyRelease": 0.48,
+        "age": 0.21,
+        "reverb": 0.06,
+        "model": 2
+      }
+    },
+    {
+      "name": "Songwriter",
+      "values": {
+        "tone": 0.37,
+        "felt": 0.47,
+        "touch": 0.52,
+        "width": 0.51,
+        "resonance": 0.61,
+        "player": 0.73,
+        "room": 0.44,
+        "tape": 0.16,
+        "reverb": 0.13,
+        "model": 2
+      }
+    },
+    {
+      "name": "Brick Wall",
+      "values": {
+        "tone": 0.66,
+        "hammers": 0.67,
+        "felt": 0.13,
+        "close": 0.6,
+        "room": 0.72,
+        "roomSize": 0.35,
+        "preDelay": 0.11,
+        "decay": 0.14,
+        "reverb": 0.29,
+        "model": 2
+      }
+    }
+  ],
+  "zones": []
+}

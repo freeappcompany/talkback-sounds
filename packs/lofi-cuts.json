@@ -1,0 +1,49 @@
+{
+  "id": "lofi-cuts",
+  "instrument": "kit",
+  "title": "Lo-fi Cuts",
+  "detail": "Dusty percussion and one-shots",
+  "variant": 1,
+  "version": 1,
+  "credit": "Talkback Studio",
+  "license": "Original Talkback Studio presets",
+  "presets": [
+    {
+      "name": "Found in a Box",
+      "values": {
+        "kick": 16,
+        "snare": 18,
+        "hat": 17,
+        "tom": 19,
+        "decay": 0.84,
+        "tune": -2,
+        "bank": 1
+      }
+    },
+    {
+      "name": "Copy Shop",
+      "values": {
+        "kick": 19,
+        "snare": 22,
+        "hat": 18,
+        "tom": 16,
+        "decay": 0.61,
+        "tune": 2,
+        "bank": 1
+      }
+    },
+    {
+      "name": "Street Corner",
+      "values": {
+        "kick": 18,
+        "snare": 17,
+        "hat": 21,
+        "tom": 18,
+        "decay": 1.21,
+        "tune": -3,
+        "bank": 1
+      }
+    }
+  ],
+  "zones": []
+}
