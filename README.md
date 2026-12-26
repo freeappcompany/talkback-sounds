@@ -4,9 +4,13 @@ The optional Sound Library for Talkback Studio. The catalogue has 114 packs and 
 
 ## Play the library
 
-1. In Talkback Studio, open **Window › Sound Library**.
-2. Click the drive at the bottom left, then **Source…**. Paste the catalogue address below and choose **Use catalogue**.
-3. Pick an instrument, download a pack and try a preset. You can install just the packs you want.
+If Talkback Studio asks you about sounds on first launch, click **Download in Background** for everything or **Choose Packs…** to pick a few. Want the recordings on another drive? Click **Choose Folder…** before you start.
+
+If you clicked **Later**, open **Window › Sound Library** any time. You can also click **Get sounds** in an instrument or **Get recordings** in Studio Drums and Drum Trigger. If a session is missing a pack, click the warning in the instrument to get just that pack.
+
+Open **Downloads** in the library to see what’s left. You can close the library and keep working. If you quit Talkback Studio, open **Downloads** again and click **Resume all**. To move installed packs, go to **Settings › Storage**.
+
+If you’ve already picked another catalogue, click the drive at the bottom left of the library, then **Source…** and **Talkback Sounds**. On older builds, paste this address into **Source…** and click **Use catalogue**.
 
 ```text
 https://github.com/freeappcompany/talkback-sounds/releases/download/v1.0.0/catalog.json
@@ -91,7 +95,7 @@ Pack metadata is the source of each full credit, licence and URL. Review the sho
 
 Keep `packs/`, `scripts/`, `tests/`, `provenance/`, `recording-credits.json` and the documentation in git. The ignored `release/` directory is generated and contains one flat set of assets. Run the check after building. Resolve any stale files before publishing. The builder includes `ATTRIBUTION.md` alongside `catalog.json` when a release contains recordings. Keep them together. The builder never contacts a server.
 
-Upload the contents of one verified `release/` folder as assets of the same GitHub release. The catalogue address should end with `/releases/download/<tag>/catalog.json`. Set the catalogue source in the app to that full HTTPS address. Do not mix files from different builds or replace a published tag. A pack ID stays the same when its contents change. Increase its integer version and publish a new release. When using a tagged catalogue address, select the new tag in Sound storage to see its updates. No owner, repository name, tag, access token or remote is required to develop locally.
+Upload the contents of one verified `release/` folder as assets of the same GitHub release. The catalogue address should end with `/releases/download/<tag>/catalog.json`. To try another release, open Sound storage, click **Source…**, paste its full HTTPS address and click **Use Address**. The app ships with a copy of the default catalogue for offline browsing. Update the tag and bundled catalogue together when changing that default. Do not mix files from different builds or replace a published tag. A pack ID stays the same when its contents change. Increase its integer version and publish a new release. When using a tagged catalogue address, select the new tag in Sound storage to see its updates. No owner, repository name, tag, access token or remote is required to develop locally.
 
 ## Authoring
 
