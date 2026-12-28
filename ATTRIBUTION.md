@@ -52,6 +52,12 @@ VocalSet by J. Wilkins, P. Seetharaman, A. Wahl and B. Pardo, 2018, https://doi.
 
 [VocalSet · thepok](https://github.com/thepok/epic-choir)
 
+### Steinway D v1
+
+bitKlavier Grand Sample Library by Daniel Trueman, Princeton University. Recorded by Andrés Villalta, played by Matt Wang. Eight of sixteen dynamics and three of nine microphone pairs, shortened, mapped and levelled by Talkback Studio.
+
+[Daniel Trueman · Princeton University](https://bitklavier.com/the-bitklavier-grand/)
+
 ## CC0 1.0
 
 [CC0 1.0 licence and terms](https://creativecommons.org/publicdomain/zero/1.0/)
@@ -91,6 +97,12 @@ Karoryfer Samples, Gogodze Phu Vol II and Big Rusty Drums. Individual hits selec
 Karoryfer Samples, Swirly Drums. Individual hits selected, mapped and levelled by Talkback Studio.
 
 [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples)
+
+### Meta Upright v1
+
+Meta Piano by Meta’s Creative Audio team, Meta Open Sound. Key noise from Upright Y and pedal noise from Knight Upright, VCSL Keys by Versilian Studios, the latter recorded by Simon Dalzell of Ivy Audio. Mapped and levelled by Talkback Studio.
+
+[Meta Open Sound](https://github.com/facebookincubator/Meta-open-sound)
 
 ### Spanish Classical v1
 

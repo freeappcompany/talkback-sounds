@@ -1,6 +1,6 @@
 # Talkback Sounds
 
-The optional Sound Library for Talkback Studio. The catalogue has 114 packs and 372 presets. The 78 sampled packs hold 264 presets built from 16,564 distinct source recordings. The remaining 36 packs supply 108 presets for the built-in instruments. The complete download is 5.04 GB. The catalogue, 114 indices, 546 FLAC files and [recording credits](ATTRIBUTION.md) make up 662 release assets.
+The optional Sound Library for Talkback Studio. The catalogue has 116 packs and 381 presets. The 80 sampled packs hold 273 presets built from 18,119 distinct source recordings. The remaining 36 packs supply 108 presets for the built-in instruments. The complete download is 6.99 GB. The catalogue, 116 indices, 641 FLAC files and [recording credits](ATTRIBUTION.md) make up 759 release assets.
 
 ## Play the library
 
@@ -13,10 +13,10 @@ Open **Downloads** in the library to see what’s left. You can close the librar
 If you’ve already picked another catalogue, click the drive at the bottom left of the library, then **Source…** and **Talkback Sounds**. On older builds, paste this address into **Source…** and click **Use catalogue**.
 
 ```text
-https://github.com/freeappcompany/talkback-sounds/releases/download/v1.0.0/catalog.json
+https://github.com/freeappcompany/talkback-sounds/releases/download/v1.1.0/catalog.json
 ```
 
-[Browse the v1.0.0 release](https://github.com/freeappcompany/talkback-sounds/releases/tag/v1.0.0) for individual files. The app checks each download and keeps installed sounds available offline. Click the byline on a recorded pack to see its creators, original source, changes and licence.
+[Browse the v1.1.0 release](https://github.com/freeappcompany/talkback-sounds/releases/tag/v1.1.0) for individual files. The app checks each download and keeps installed sounds available offline. Click the byline on a recorded pack to see its creators, original source, changes and licence.
 
 ## Giving credit
 
@@ -26,7 +26,7 @@ Read the [pack-by-pack credits](ATTRIBUTION.md) or the [source notes and demo cr
 
 | Instrument | Recorded packs | Preset-only packs | Presets |
 | --- | ---: | ---: | ---: |
-| Pianos | 8 | 4 | 38 |
+| Pianos | 10 | 4 | 47 |
 | Electric Keys | 7 | 4 | 33 |
 | Tonewheel | 3 | 2 | 18 |
 | Studio Bass | 3 | 3 | 19 |
@@ -39,9 +39,20 @@ Read the [pack-by-pack credits](ATTRIBUTION.md) or the [source notes and demo cr
 | Glass | 6 | 4 | 30 |
 | Studio Drums | 13 | 3 | 60 |
 | Kit 16 | — | 2 | 6 |
-| **Total** | **78** | **36** | **372** |
+| **Total** | **80** | **36** | **381** |
 
-Studio Drums and Drum Trigger share their recordings. Kit 16 uses the session's own audio files. The optional **Room and Hands** kit is a separate local export. Running `scripts/pads.py` creates it in `one-shots/`. Group the files by their two-digit pad number and drop all three takes for a pad together, softest first. Their final digits 1, 2 and 3 indicate velocity order. `provenance/kit-16.tsv` lists the 48 files and the original source of each. These local WAVs are separate from the 114 catalogue packs.
+Pianos plays recordings only. Each of its four pianos has a pack of its own and is silent without it.
+
+| Piano | Pack | Download |
+| --- | --- | ---: |
+| Studio Grand | Steinway D | 1.47 GB |
+| Midnight Grand | Salamander C5 | 723 MB |
+| The Upright | Meta Upright | 481 MB |
+| Old Town | Knight Upright | 166 MB |
+
+Steinway D takes 4.6 GB of memory and needs a Mac with 16 GB.
+
+Studio Drums and Drum Trigger share their recordings. Kit 16 uses the session's own audio files. The optional **Room and Hands** kit is a separate local export. Running `scripts/pads.py` creates it in `one-shots/`. Group the files by their two-digit pad number and drop all three takes for a pad together, softest first. Their final digits 1, 2 and 3 indicate velocity order. `provenance/kit-16.tsv` lists the 48 files and the original source of each. These local WAVs are separate from the 116 catalogue packs.
 
 The original authoring checkout also contains `sessions/Recorded Instruments/Recorded Instruments.talkback`. Open it in Talkback Studio to try all 12 recorded instruments, Drum Trigger and the Room and Hands kit. It starts with no notes or clips. The 48 pad samples travel with this session. The other tracks refer to installed sounds. The session and its credits stay local and are outside the download catalogue.
 
@@ -73,6 +84,10 @@ python3.11 -m venv .venv
 .venv/bin/python scripts/get_archives.py --sources sources --offline
 .venv/bin/python scripts/get_recordings.py --sources sources --offline
 .venv/bin/python scripts/map_recordings.py --sources sources
+.venv/bin/python scripts/meta_upright.py
+.venv/bin/python scripts/steinway.py list
+.venv/bin/python scripts/steinway.py fetch
+.venv/bin/python scripts/steinway.py build
 .venv/bin/python scripts/pads.py --sources sources
 .venv/bin/python scripts/pads.py --sources sources --check
 .venv/bin/python scripts/credits.py
@@ -83,7 +98,9 @@ python3.11 -m venv .venv
 
 On a fresh checkout, review [the source list](CREDITS.md) and omit `--offline` on the two retrieval commands for the first run. They fetch only the approved snapshots. `scripts/archives.json` fixes each archive by SHA-256. `scripts/get_recordings.py` pins five Git trees and verifies the selected individual files. If a match fails, keep the current local copy and review the publisher's new revision before updating any expected hashes.
 
-The cache uses `sources/originals` for archives, `sources/meta` for source metadata and `sources/raw` for individual takes. A complete cache occupies about 16 GB. Allow another 5 GB each for the authored recordings, release, installer destination and temporary copies during verification. The local sound library can be used without the original source cache.
+`scripts/meta_upright.py` names the file it needs. It takes key and pedal noises from Upright Y and Knight Upright, so map those first. `scripts/steinway.py` goes to archive.org for `list` and `fetch`, and the 2.6 GB it gets can take an hour.
+
+The cache uses `sources/originals` for archives, `sources/meta` for source metadata and `sources/raw` for individual takes. A complete cache occupies about 19 GB. Allow another 7 GB each for the authored recordings, release, installer destination and temporary copies during verification. The local sound library can be used without the original source cache.
 
 To rebuild just a few packs, add their IDs to the mapping command, for example `.venv/bin/python scripts/map_recordings.py --sources sources upright-y reel-bowed`. Each pack gets a `provenance/<id>.tsv` ledger. It ties each range of frames in a FLAC file to the input path and original digest. See [Recording credits](CREDITS.md) for what changed.
 

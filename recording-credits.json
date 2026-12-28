@@ -1,4 +1,8 @@
 {
+  "https://bitklavier.com/the-bitklavier-grand/": {
+    "byline": "Daniel Trueman · Princeton University",
+    "license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
   "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html": {
     "byline": "Roberto · FreePats",
     "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
@@ -9,6 +13,10 @@
   },
   "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW": {
     "byline": "Gonzalo & Roberto · FreePats",
+    "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "https://github.com/facebookincubator/Meta-open-sound": {
+    "byline": "Meta Open Sound",
     "license": "CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/026-Acoustic%20Guitar%20%28steel%29.sfz": {

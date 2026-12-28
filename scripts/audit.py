@@ -17,6 +17,9 @@ ALL = (1<<127)-1
 RANGE = {"pianos":(21,108),"bass":(28,67),"reel":(36,96),"glass":(24,96),
          "chamber":(24,96),"strings":(36,84),"tonewheel":(24,96),"clav":(29,88),
          "acoustic":(40,88),"tape":(43,77)}
+# Decoded bytes. A Mac gives a pack a third of its memory, so this one needs 16 GB.
+LIMIT = 2_800_000_000
+LARGE = {"steinway-d": 5_000_000_000}
 ELECTRIC = [(28,100),(33,96),(29,89),(21,108)]
 
 
@@ -86,11 +89,13 @@ def provenance(data, raw, known):
             f = record["asset"]
             offset = int(record["frame"])
             length = int(record["length"])
-            digest = record["sha256"]
+            # A take that was read in part has the checksum its archive gives for the whole file.
+            hashed = "sha256" in record
+            digest = record["sha256"] if hashed else record["crc32"]
             source = record["source"]
             check(f in unique_files and length>=2 and 0<=int(record["shift"])<30,f)
-            check(bool(source) and "\\" not in source and not Path(source).is_absolute() and ".." not in Path(source).parts and re.fullmatch("[a-f0-9]{64}",digest),source)
-            if source not in known and raw:
+            check(bool(source) and "\\" not in source and not Path(source).is_absolute() and ".." not in Path(source).parts and re.fullmatch("[a-f0-9]{64}" if hashed else "[a-f0-9]{8}",digest),source)
+            if source not in known and raw and hashed:
                 path = raw/source
                 check(path.resolve().is_relative_to(raw.resolve()) and not path.is_symlink(),source)
                 with path.open("rb") as asset:
@@ -103,12 +108,13 @@ def provenance(data, raw, known):
         length,size = flac(real/f)
         memory += size
         guard = 0 if data["instrument"] in ("reel","glass") else 64
-        at = guard
-        for start,end in rows:
-            check(start==at,f"{f} guard missing")
-            at = end+2*guard
-        check(length==at-guard,f"{f} incomplete file")
-    check(memory<=2_800_000_000,slug+" would exceed the 8 GB Mac target")
+        last = 0
+        for i,(start,end) in enumerate(rows):
+            # Silence before every take. The strips of pack_audio.py have it after each as well.
+            check(start-last in ((guard,2*guard) if i else (guard,)),f"{f} guard missing")
+            last = end
+        check(length-last in (0,guard),f"{f} incomplete file")
+    check(memory<=LARGE.get(slug,LIMIT),slug+" would exceed the memory of the Mac it is for")
     for z in data["zones"]:
         rows = intervals[z["file"]]
         start,end = z.get("start",0),z.get("end",rows[-1][1])
@@ -142,7 +148,7 @@ def audit(sources=None):
     total = len(assets)+len(ids)+1+int(recorded > 0)  # catalogue and recording credits
     check(total<=1000,f"{total} assets exceed the planned release size")
     print(f"{recorded} recorded packs and {len(ids)-recorded} setting packs, {len(patches)} presets ({count} recorded)")
-    print(f"{zones} zones, {rows} takes with {len(set(known.values()))} distinct source hashes, {len(assets)} FLAC assets")
+    print(f"{zones} zones, {rows} takes with {len(set(known.values()))} distinct source checksums, {len(assets)} FLAC assets")
     print(f"All key, velocity, stroke, alternate and register checks passed. {total} release files.")
 
 
