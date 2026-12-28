@@ -62,11 +62,23 @@ bitKlavier Grand Sample Library by Daniel Trueman, Princeton University. Recorde
 
 [CC0 1.0 licence and terms](https://creativecommons.org/publicdomain/zero/1.0/)
 
+### Black Guitar v1, Green Guitar v1
+
+Black And Green Guitars by Karoryfer Lecolds, recorded by Brian Wood. Mapped, tuned and levelled by Talkback Studio.
+
+[Karoryfer Lecolds · Brian Wood](https://github.com/sfzinstruments/karoryfer.black-and-green-guitars)
+
 ### Behind the Bridge v1, Black Ghosts v1, Black and Blue v1
 
 Black and Blue Basses, Karoryfer Samples. Remapped to sounding pitch and levelled by Talkback Studio.
 
 [Karoryfer Samples](https://shop.karoryfer.com/pages/free-black-and-blue-basses)
+
+### Emilyguitar v1
+
+Emilyguitar by Karoryfer Lecolds. Mapped, tuned and levelled by Talkback Studio.
+
+[Karoryfer Lecolds](https://github.com/sfzinstruments/karoryfer.emilyguitar)
 
 ### Martin HD28 v1
 
@@ -98,9 +110,21 @@ Karoryfer Samples, Swirly Drums. Individual hits selected, mapped and levelled b
 
 [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples)
 
+### Meta Nylon v1
+
+Meta Nylon Guitar by Meta’s Creative Audio team, Meta Open Sound. Mapped, tuned and levelled by Talkback Studio.
+
+[Meta Open Sound](https://github.com/facebookincubator/Meta-open-sound)
+
 ### Meta Upright v1
 
 Meta Piano by Meta’s Creative Audio team, Meta Open Sound. Key noise from Upright Y and pedal noise from Knight Upright, VCSL Keys by Versilian Studios, the latter recorded by Simon Dalzell of Ivy Audio. Mapped and levelled by Talkback Studio.
+
+[Meta Open Sound](https://github.com/facebookincubator/Meta-open-sound)
+
+### Meta Steel v1
+
+Meta Steel Guitar by Meta’s Creative Audio team, Meta Open Sound. Mapped, tuned and levelled by Talkback Studio.
 
 [Meta Open Sound](https://github.com/facebookincubator/Meta-open-sound)
 

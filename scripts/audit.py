@@ -16,7 +16,7 @@ else:
 ALL = (1<<127)-1
 RANGE = {"pianos":(21,108),"bass":(28,67),"reel":(36,96),"glass":(24,96),
          "chamber":(24,96),"strings":(36,84),"tonewheel":(24,96),"clav":(29,88),
-         "acoustic":(40,88),"tape":(43,77)}
+         "acoustic":(40,88),"guitar":(40,88),"tape":(43,77)}
 # Decoded bytes. A Mac gives a pack a third of its memory, so this one needs 16 GB.
 LIMIT = 2_800_000_000
 LARGE = {"steinway-d": 5_000_000_000}
@@ -33,7 +33,9 @@ def coverage(data):
     hits = defaultdict(int)
     for z in data["zones"]:
         validate(z)
-        group = tuple(z.get(c) for c in ("low","high","soft","loud","model","articulation","layer","trigger","alternates"))
+        # Only the pianos have a pedal that is heard. A key that is let go is 1.
+        check(kind=="pianos" or z.get("trigger",0)<2,f"{slug} has the noise of a pedal")
+        group = tuple(z.get(c) for c in ("low","high","soft","loud","model","articulation","layer","string","trigger","alternates"))
         takes[group][z.get("alternate",0)] += 1
         if z.get("trigger",0)!=0 or z.get("alternate",0)!=0:
             continue
@@ -47,7 +49,7 @@ def coverage(data):
         keys = {p["key"]:range(len(p["articulations"])) for p in DRUMS}
     else:
         low,high = ELECTRIC[data["variant"]] if kind=="electric" else RANGE[kind]
-        styles = range(3) if kind in ("bass","acoustic","chamber") else (None,)
+        styles = range(3) if kind in ("bass","acoustic","chamber") else ((0,2) if data["variant"] else (0,)) if kind=="guitar" else (None,)
         keys = {k:styles for k in range(low,high+1)}
     models = {"chamber":range(4),"tonewheel":range(2),"drums":range(3)}.get(kind,[data["variant"]])
     for key,styles in keys.items():

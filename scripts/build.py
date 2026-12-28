@@ -17,13 +17,13 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 META = ("id", "instrument", "title", "detail", "variant", "version", "credit", "license")
-KINDS = "electric pianos drums bass chamber acoustic glass tonewheel tape strings clav reel kit".split()
+KINDS = "electric pianos drums bass guitar chamber acoustic glass tonewheel tape strings clav reel kit".split()
 SLUG = re.compile(r"[a-z0-9][a-z0-9-]{0,95}")
 MAX = 16 * 1024 * 1024
 CONTROLS = json.loads((ROOT/"scripts"/"controls.json").read_text(encoding="utf-8"))
 DRUMS = json.loads((ROOT/"scripts"/"drums.json").read_text(encoding="utf-8"))
 ZONE_FIELDS = frozenset(("file root low high soft loud gain pan cents tracking untuned start end "
-                         "crossfade model layer articulation alternate alternates trigger loopStart loopEnd").split())
+                         "crossfade model layer articulation alternate alternates trigger loopStart loopEnd string").split())
 
 
 def unique(pairs):
@@ -65,7 +65,7 @@ def validate(zone):
     for key, low, high in [
         ("start", 0, 10**9), ("end", zone.get("start", 0) + 2, 10**9),
         ("trigger", 0, 3), ("alternates", 1, 64), ("alternate", 0, zone.get("alternates", 1) - 1),
-        ("model", 0, 126), ("layer", 0, 126), ("articulation", 0, 126), ("crossfade", 0, 10**9),
+        ("model", 0, 126), ("layer", 0, 126), ("articulation", 0, 126), ("string", 0, 5), ("crossfade", 0, 10**9),
     ]:
         check(key not in zone or in_range(zone[key], low, high), key)
     for field, a, b in [("gain", -96, 24), ("pan", -1, 1), ("tracking", 0, 1), ("cents", -1200, 1200)]:

@@ -541,6 +541,73 @@
       "min" : 0
     }
   },
+  "guitar" : {
+    "amp" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "bridge" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "drive" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "model" : {
+      "choices" : [
+        "Onyx",
+        "Seafoam",
+        "Club"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "neck" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "noise" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "output" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "spring" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "technique" : {
+      "choices" : [
+        "Open",
+        "Muted",
+        "Staccato"
+      ],
+      "integer" : true,
+      "max" : 2,
+      "min" : 0
+    },
+    "tone" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    },
+    "tremolo" : {
+      "integer" : false,
+      "max" : 1,
+      "min" : 0
+    }
+  },
   "kit" : {
     "bank" : {
       "integer" : true,
